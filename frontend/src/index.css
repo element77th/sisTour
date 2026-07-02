@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 20 14% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 20 14% 12%;
+    --primary: 350 75% 44%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 38 60% 94%;
+    --secondary-foreground: 20 14% 20%;
+    --muted: 40 20% 94%;
+    --muted-foreground: 25 8% 45%;
+    --accent: 42 90% 55%;
+    --accent-foreground: 20 14% 12%;
+    --border: 30 15% 88%;
+    --input: 30 15% 88%;
+    --ring: 350 75% 44%;
+    --radius: 0.625rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}

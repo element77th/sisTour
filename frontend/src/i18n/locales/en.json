@@ -1,0 +1,41 @@
+{
+  "nav": {
+    "home": "Home",
+    "destinations": "Destinations"
+  },
+  "lang": {
+    "en": "English",
+    "zh": "中文"
+  },
+  "landing": {
+    "badge": "Curated for international travelers",
+    "title": "Discover the Real China",
+    "subtitle": "Five iconic destinations with day-by-day itineraries, local food guides, and bilingual tips — no visa stress, just inspiration.",
+    "cta": "Explore Destinations",
+    "feature1Title": "5 Iconic Cities",
+    "feature1Desc": "Beijing, Shanghai, Xi'an, Guilin & Chengdu — the essentials for first-time visitors.",
+    "feature2Title": "Day-by-Day Routes",
+    "feature2Desc": "Clear itineraries with duration estimates so you can plan with confidence.",
+    "feature3Title": "Local Food Picks",
+    "feature3Desc": "Must-try dishes with descriptions in English and Chinese."
+  },
+  "destinations": {
+    "title": "Destinations",
+    "subtitle": "Pick a city to see routes and food recommendations.",
+    "viewDetails": "View guide",
+    "loading": "Loading destinations…",
+    "error": "Could not load destinations. Please try again later."
+  },
+  "detail": {
+    "back": "All destinations",
+    "itinerary": "Itinerary",
+    "day": "Day {{day}}",
+    "food": "Local Food",
+    "loading": "Loading…",
+    "error": "Destination not found.",
+    "location": "Region"
+  },
+  "footer": {
+    "tagline": "Demo travel guide · Railway + Vercel"
+  }
+}

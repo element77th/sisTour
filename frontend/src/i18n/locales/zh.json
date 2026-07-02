@@ -1,0 +1,41 @@
+{
+  "nav": {
+    "home": "首页",
+    "destinations": "目的地"
+  },
+  "lang": {
+    "en": "English",
+    "zh": "中文"
+  },
+  "landing": {
+    "badge": "为国际游客精选",
+    "title": "发现真正的中国",
+    "subtitle": "五大经典目的地，含逐日行程、美食指南与中英双语介绍——轻松获取旅行灵感。",
+    "cta": "探索目的地",
+    "feature1Title": "5 座经典城市",
+    "feature1Desc": "北京、上海、西安、桂林、成都——首次来华必游之选。",
+    "feature2Title": "逐日行程",
+    "feature2Desc": "清晰路线与时长预估，方便你从容规划。",
+    "feature3Title": "地道美食",
+    "feature3Desc": "必吃佳肴，中英双语介绍，点餐不再迷茫。"
+  },
+  "destinations": {
+    "title": "目的地",
+    "subtitle": "选择城市，查看行程与美食推荐。",
+    "viewDetails": "查看攻略",
+    "loading": "加载中…",
+    "error": "无法加载目的地，请稍后重试。"
+  },
+  "detail": {
+    "back": "全部目的地",
+    "itinerary": "行程安排",
+    "day": "第 {{day}} 天",
+    "food": "当地美食",
+    "loading": "加载中…",
+    "error": "未找到该目的地。",
+    "location": "所在区域"
+  },
+  "footer": {
+    "tagline": "旅游 Demo · Railway + Vercel 部署"
+  }
+}

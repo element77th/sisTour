@@ -2,7 +2,7 @@
 builder = "NIXPACKS"
 
 [deploy]
-startCommand = "java -jar target/travel-backend-1.0.0.jar"
+startCommand = "java -jar app.jar"
 healthcheckPath = "/api/destinations"
 healthcheckTimeout = 300
 restartPolicyType = "ON_FAILURE"

@@ -5,7 +5,7 @@
 ## 架构
 
 ```
-浏览器 → Vercel (React) → /api/* 代理 → Railway (Spring Boot + MySQL)
+浏览器 → Vercel (React) → Railway (Spring Boot + MySQL)
 ```
 
 | 层 | 技术 |
@@ -88,13 +88,21 @@ SPRING_DATASOURCE_PASSWORD=${{MYSQLPASSWORD}}
 
 1. 将 `frontend/` 推送到 GitHub
 2. [vercel.com](https://vercel.com) → Add New Project → 选择仓库
-3. 修改 `frontend/vercel.json` 中 `destination` 为你的 Railway 后端地址
-4. （可选）`VITE_API_BASE_URL` 留空即可——生产环境通过 `vercel.json` 代理 `/api`
-5. Deploy 后获得 `https://china-travel.vercel.app`
+3. 在 Vercel Project Settings → Environment Variables 中设置：
+
+| 变量 | 值 |
+|------|-----|
+| `VITE_API_BASE_URL` | Railway 后端公网 URL，例如 `https://travel-backend.up.railway.app` |
+
+4. Deploy 后获得 `https://china-travel.vercel.app`
 
 ### CORS
 
-后端 `application.yml` 通过 `CORS_ALLOWED_ORIGINS` 控制，部署时设为 Vercel 域名。
+后端 `application.yml` 通过 `CORS_ALLOWED_ORIGINS` 控制，部署时设为 Vercel 域名。多个来源可用英文逗号分隔，例如：
+
+```
+CORS_ALLOWED_ORIGINS=https://china-travel.vercel.app,https://china-travel-git-main-your-team.vercel.app
+```
 
 ## 页面路由
 
